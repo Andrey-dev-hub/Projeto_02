@@ -1,0 +1,83 @@
+body{
+    background-image: url(imagens/background-2426328_640.jpg);
+}
+
+.logo{
+width: 250px;
+position: left;
+
+
+}
+
+.menu{
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    height: -400px;
+    border: 3px solid black;
+    position: absolute ;
+    top: 35px;
+    right: 200px;
+
+    
+}
+
+.espanha{
+border: 5px solid black;
+position: absolute;
+top: 700px;
+right: 350px;
+}
+
+.sobre-espanha{
+border: 5px solid black;
+position: absolute;
+top: 750px;
+right: 350px;
+}
+
+.ibiza-espanha{
+border: 5px solid black;
+position: absolute;
+top: 1100px;
+right: 150px;
+}
+
+  .contato-espanha{
+    border: 5px solid black;
+    position: absolute; 
+    top: 250px;
+    right: 200px;
+    width: 500px;
+  }
+
+.moeda{
+  background-color: aliceblue;
+  border: 2px solid black;
+  text-align: center;
+  font-size: medium;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+.dado{
+  text-decoration: underline;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: gold;
+}
+
+
+
+#cabecalho{
+  background-color: rgb(148, 141, 141);
+  border: 2px solid rgb(240, 234, 234);
+
+}
+
+#conteudo{
+  border: 5px solid rgb(210, 100, 11);
+  background-color: rgb(254, 255, 255);
+  text-align: justify;
+ 
+}
